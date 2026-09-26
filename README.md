@@ -55,6 +55,7 @@ Vocabulario compartido, marcos de gestión de riesgo y taxonomías de amenaza pa
 - **CISA AI Guidelines / AI Security Best Practices** — guía conjunta para sistemas de IA/ML. https://www.cisa.gov/ai
 - **ENISA Multilayer Framework for Good Cybersecurity Practices for AI** — framework de buenas prácticas de ciberseguridad para IA. https://www.enisa.europa.eu/publications/multilayer-framework-for-good-cybersecurity-practices-for-ai
 - **AI Incident Database** — casos documentados de incidentes de IA para ejercicios de gobernanza y descubrimiento de riesgos. *(recurso citado por la fuente `Awesome-Hacking-with-AI`, sin URL propia en el material original)*
+- **Orca AI Incident Archive** 🟢🔬 — base de datos abierta de incidentes reales de seguridad de agentes de IA, mes a mes desde enero de 2025; cada registro enlaza fuentes primarias, incluye un diagrama de la cadena de ataque y distingue daño confirmado de demostraciones de investigación. Exportación JSON/CSV, licencia CC BY 4.0. https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive
 - **AVID Taxonomy** — vocabulario estructurado para identificación y documentación de riesgos de IA. *(sin URL propia en el material original)*
 - **MLSecOps Top 10 / The MLSecOps Top 10** — prácticas de seguridad top para operaciones de machine learning. https://ethical.institute/security.html
 - **NIST Adversarial ML Taxonomy** — terminología compartida para amenazas y mitigaciones de ML adversario. *(sin URL propia en el material original)*
