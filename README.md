@@ -112,6 +112,7 @@ Una aplicación de IA es más que un modelo: prompts, fuentes de recuperación, 
 - **Ship Safe** 🟢🟠 — CLI de seguridad local para código de aplicación, configuración de agentes de IA/MCP, secretos, dependencias, CI y superficies cloud/IaC, con chequeos determinísticos, análisis opcional asistido por IA y salida SARIF. https://github.com/asamassekou10/ship-safe
 - **AgentSeal** 🟠⚠️ — CLI de seguridad de agentes y librería runtime para escanear servidores MCP, skills, prompts y configuración, más workflows de guard/monitoreo local con red-teaming opcional asistido por modelo. Licencia FSL-1.1-Apache-2.0 (source-available, no OSI). https://github.com/getagentseal/agentseal
 - **SlowMist Agent Security** 🟢 — skill y workflow de revisión de seguridad para auditar skills de agente, servidores MCP, repositorios, URLs y documentos antes de instalación o uso. https://github.com/slowmist/slowmist-agent-security
+- **RemMap** 🟢 — CLI y servidor MCP local que encuentra configuraciones de agentes de IA, MCP y skills, y las audita sin conexión junto con workflows de CI y archivos de infraestructura. https://github.com/remmapai/remmap
 
 ### 2.3 Protección y Enforcement en Runtime
 
