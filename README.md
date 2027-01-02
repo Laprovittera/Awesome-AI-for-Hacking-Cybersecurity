@@ -156,6 +156,7 @@ Una aplicación de IA es más que un modelo: prompts, fuentes de recuperación, 
 - **Norviq** 🟢 — punto de enforcement de política Kubernetes para tool calls de agentes LLM que fija (pin) cada definición de herramienta por hash de contenido en el descubrimiento y evalúa cada `tools/call` contra política OPA/Rego. *(sin URL propia confirmada en la fuente original)*
 - **Lunar** 🟢🟠 — gateway API y MCP que combina visibilidad de tráfico saliente, enforcement de política, límites de tasa, retries, circuit breakers y agregación centralizada de servidores MCP. (Lunar.dev) *(sin URL propia confirmada en la fuente original)*
 - **Adrian** 🟢🟠 — capa de monitoreo e intervención runtime que correlaciona acciones de agentes con trazas de razonamiento disponibles, vía SDKs Python/TypeScript e integración con Claude Code. (Secure Agentics) *(sin URL propia confirmada en la fuente original)*
+- **superblood** 🟢 — harness de agente de programación en pre-alpha (Blood, MIT) que impone en runtime el bloqueo de alcance por tarea y la redacción de secretos, con conciencia de cuota y respaldo ante HTTP 429 y supervisión por Telegram; todavía no es seguro para claves API reales. https://github.com/yanstd888/superblood
 
 ### 2.4 Seguridad de MCP (Model Context Protocol)
 
